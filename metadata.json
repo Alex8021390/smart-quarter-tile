@@ -1,0 +1,17 @@
+{
+    "KPackageStructure": "KWin/Script",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Custom Script"
+            }
+        ],
+        "Description": "Автоматически сжимает окно из 1/2 в 1/4 при появлении окна в четверти и возвращает обратно при закрытии или сворачивании",
+        "Icon": "preferences-system-windows",
+        "Id": "smart-quarter-tile",
+        "Name": "Smart Half-Quarter Tile",
+        "Version": "1.0"
+    },
+    "X-Plasma-API": "javascript",
+    "X-Plasma-MainScript": "code/main.js"
+}
