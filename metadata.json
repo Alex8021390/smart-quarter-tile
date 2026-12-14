@@ -3,14 +3,16 @@
     "KPlugin": {
         "Authors": [
             {
-                "Name": "Custom Script"
+                "Name": "Alex8021390"
             }
         ],
-        "Description": "Автоматически сжимает окно из 1/2 в 1/4 при появлении окна в четверти и возвращает обратно при закрытии или сворачивании",
+        "Description": "Automatically shrinks a half-tiled window to a quarter when another window is tiled in the same column, and restores it when the neighbor is closed, minimized, or moved.",
+        "Description[ru]": "Автоматически сжимает окно из 1/2 в 1/4 при добавлении окна в ту же колонку и возвращает обратно при закрытии, сворачивании или переносе.",
         "Icon": "preferences-system-windows",
         "Id": "smart-quarter-tile",
         "Name": "Smart Half-Quarter Tile",
-        "Version": "1.0"
+        "Version": "1.0",
+        "Website": "https://github.com/Alex8021390/smart-quarter-tile"
     },
     "X-Plasma-API": "javascript",
     "X-Plasma-MainScript": "code/main.js"
